@@ -2,7 +2,7 @@
 
 Hi! This is my first web project. It's a simple website where you can look for places to stay in Agra, Jaipur, Goa and Manali.
 
-👉 **Try it:** https://mayanksharma-aiml.github.io/Destination-Website/
+👉 **Try it:** https://mayanksharma-aiml.github.io/destination-website/
 
 ## What you can do
 

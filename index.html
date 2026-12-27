@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Destination — Find your perfect stay</title>
+<meta content="Discover beautiful stays, boutique hotels and unforgettable escapes with Destination." name="description"/>
+<link href="https://images.unsplash.com" rel="preconnect"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+
+<link href="style.css" rel="stylesheet"/></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">Destination<span>O</span></a><nav class="navlinks"><a href="#explore">Explore stays</a><a href="#destinations">Destinations</a><a href="#about">Why Destination</a></nav><div class="navright"><a class="host" href="#about">Become a host</a><button aria-label="Profile" class="avatar" id="profile">☰</button></div></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow"><b></b> Your next escape starts here</div>
+<h1>Stay somewhere<br/><em>you’ll remember.</em></h1>
+<p>Find thoughtful stays, hidden gems, and places that feel a little more like you. Your perfect trip is just a search away.</p>
+<div class="search" id="searchform">
+<div class="field"><label for="where">Where to?</label><input id="where" placeholder="City, destination or hotel" value=""/></div>
+<div class="field"><label for="checkin">Check in</label><input id="checkin" type="date"/></div>
+<div class="field"><label for="checkout">Check out</label><input id="checkout" type="date"/></div>
+<div class="field"><label for="guests">Guests</label><select id="guests"><option>2 guests</option><option>1 guest</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></div>
+<button class="searchbtn" id="searchbtn">⌕ <span>Search stays</span></button>
+</div>
+<div class="trust"><span>✦ <strong>Handpicked places</strong></span><span>✓ Easy booking experience</span><span>♡ Made for memorable trips</span></div>
+</div></section>
+<section class="section" id="destinations"><div class="wrap"><div class="sectionhead"><div><h2>Popular destinations</h2><p>Places travellers can’t stop talking about.</p></div><a class="textlink" href="#explore">Explore all →</a></div>
+<div class="destinations">
+<a class="destination" data-city="Agra" href="#explore"><img alt="Agra destination" loading="lazy" src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/><div class="destlabel"><h3>Agra</h3><small>Culture &amp; heritage</small></div></a>
+<a class="destination" data-city="Jaipur" href="#explore"><img alt="Jaipur city" loading="lazy" src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/><div class="destlabel"><h3>Jaipur</h3><small>Colourful escapes</small></div></a>
+<a class="destination" data-city="Goa" href="#explore"><img alt="Goa beach" loading="lazy" src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/><div class="destlabel"><h3>Goa</h3><small>Beachside bliss</small></div></a>
+<a class="destination" data-city="Manali" href="#explore"><img alt="Mountain getaway" loading="lazy" src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/><div class="destlabel"><h3>Manali</h3><small>Mountain moments</small></div></a>
+</div></div></section>
+<section class="section" id="explore" style="padding-top:0"><div class="wrap"><div class="sectionhead"><div><h2>Stay your way</h2><p>Comfort, character, and a little bit of magic.</p></div><select class="sort" id="sort"><option value="recommended">Recommended</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option></select></div>
+<div class="filters"><button class="filter active" data-filter="All">All stays</button><button class="filter" data-filter="Boutique">Boutique</button><button class="filter" data-filter="Luxury">Luxury</button><button class="filter" data-filter="Budget">Budget friendly</button><button class="filter" data-filter="Nature">Nature</button></div>
+<div class="hotels" id="hotels"></div>
+</div></section>
+<section class="wrap promo" id="about"><div><h2>Make room for a new story.</h2><p>Save your favourite stays and plan the trip you’ve been dreaming about.</p></div><button id="discover">Discover your stay ↗</button></section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#">Destination<span>O</span></a><div>© 2026 Destination. A portfolio concept — stays and prices are demo data.</div><div class="footlinks"><a href="#about">About</a><a href="#about">Privacy</a><a href="#about">Contact</a></div></div></footer>
+<div class="modalback" id="modal"><div aria-modal="true" class="modal" role="dialog"><div class="modalhead"><h2 id="modaltitle">Stay details</h2><button aria-label="Close" class="close" id="close">×</button></div><p id="modaltext"></p><p><strong>Demo experience:</strong> This is a portfolio website. No real reservation or payment is made.</p><button class="confirm" id="confirm">Save this stay</button></div></div>
+<div class="toast" id="toast"></div>
+
+
+<div class="account-menu" hidden="" id="accountMenu">
+<button data-account-view="auth">Log in / Sign up</button>
+<button data-account-view="dashboard">Destination account</button>
+<button data-account-view="wallet">My wallet</button>
+<button data-account-view="bookings">Previous bookings</button>
+<button data-account-view="profile">My profile</button>
+<button class="logout-item" hidden="" id="accountLogout">Log out</button>
+</div>
+<div class="account-backdrop" hidden="" id="accountBackdrop">
+<section aria-labelledby="accountTitle" aria-modal="true" class="account-dialog" role="dialog">
+<button aria-label="Close dialog" class="account-close" id="accountClose">×</button>
+<div id="accountContent"></div>
+</section>
+</div>
+<script src="script.js"></script></body></html>
